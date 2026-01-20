@@ -1,0 +1,692 @@
+
+.Content{
+    height: 500px;
+    width: 1300px;
+    display: flex;
+    justify-content: center;
+    padding-right: 50px;
+    margin-top: 20px;
+    
+}
+
+.sexbox{
+    background-color: green;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+
+}
+
+.SignUpForm{
+    padding-left: 20px;
+    padding-top: 50px;
+    flex-direction: column;
+    height: 450px;
+    width: 1220px;
+    border: 2px solid black;
+    display: flex;
+    background-color: rgba(254, 254, 254, 0.76);
+    backdrop-filter: blur( 1px );
+    -webkit-backdrop-filter: blur( 1px );
+    border-radius: 20px;
+    backdrop-filter: 10;
+    justify-content: space-around;
+    box-shadow: 10px 10px rgb(0, 0, 0);
+    padding-top: -50px;
+    margin-top: -15px;
+    margin-left: 140px;
+
+
+}
+.gender{
+    position: absolute;
+    margin-left: 790px;
+    margin-top: -80px;
+}
+body{
+    padding-bottom: 100px;
+    height: 100px;
+    margin: 0px;
+    overflow-x: hidden; /* Hides horizontal scrollbar */
+    overflow-y: hidden;
+}
+.signname{
+    position: absolute;
+    margin-right: -70px;
+    z-index: 1;
+    font-style: italic;
+    font-size: 30px;
+    margin-top: -10px;
+
+
+}
+.showpass{
+
+    position: absolute;
+    margin-top: -25px;
+    margin-left: -120px;
+}
+
+.SignUp{
+    margin-top: 30px;
+}
+
+
+
+.cafeimg{
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    z-index: -1;
+    height: 750px;
+    width: 1350px;
+}
+.line{
+    margin-top: 15px;
+    position: absolute;
+    width: 600px;
+    height: 40px;
+    z-index: 1;
+    margin-left: 140px;
+    display: none;
+}
+
+
+.div1{
+
+    justify-content: center;
+    justify-content: space-between;
+    display: flex;
+    align-items:center;
+
+    flex-direction: row;
+    height: 300px;
+    width: 1100px;
+    margin-top: 50px;
+    margin-left: 2px;
+
+
+}
+
+
+.div2{
+
+    justify-content: center;
+    justify-content: space-around;
+    display: flex;
+    align-items:center;
+    flex-direction: row;
+    height: 300px;
+    width: 1100px;
+    margin-left: 2px;
+    margin-top: 20px;
+
+
+
+}
+
+.div3{
+    justify-content: center;
+
+    justify-content: space-around;
+    display: flex;
+    align-items:center;
+    flex-direction: row;
+    height: 300px;
+    width: 900px;
+    background-color: rgba(255, 192, 203, 0.526);
+
+
+}
+
+.div4{
+    margin-top: -180px;
+    justify-content: start;
+    display: flex;
+    align-items:center;
+    align-items: center;
+    flex-direction: row;
+    width: 620px;
+    height: 180px;
+    position: absolute;
+    margin-left: 680px;
+
+
+
+}
+
+
+
+.fname{
+    height: 30px;
+    margin-top: -40px;
+
+}
+
+
+.id_main{
+    margin-top: -60px;
+    height: 40px;
+    border-radius: 10px;
+}
+
+
+
+.exname{
+    position: absolute;
+    display: flex;
+    max-height: fit-content;
+    width: fit-content;
+    z-index: 12;
+    font-size: 15px;
+    color: red;
+    margin-left: 1000px;
+    margin-top: -120px;
+}
+
+
+.fname{
+    margin-top: -60px;
+    height: 40px;
+    border-radius: 10px;
+}
+
+.lname{
+    margin-top: -60px;
+    height: 40px;
+    border-radius: 10px;
+}
+
+.mi{
+    margin-top: -60px;
+    height: 40px;
+    border-radius: 5px;
+    font-size: 15px;
+    border-radius: 10px;
+    width: 170px;
+}
+    
+
+.Ename{
+    margin-top: -60px;
+    height: 40px;
+    border-radius: 10px;
+    width: 185px;
+}
+
+.idname{
+    margin-right: 100px;
+    font-weight: 600;
+    color: black;
+    text-shadow: 1px 1px white;
+}
+
+.namel{
+    margin-right: 100px;
+    font-weight: 600;
+    color: black;
+    text-shadow: 1px 1px white;
+}
+
+.namef{
+    margin-right: 100px;
+    font-weight: 600;
+    color: black;
+    text-shadow: 1px 1px white;
+}
+
+.MI{
+    color: black;
+    text-shadow: 1px 1px white;
+}
+
+.nameE{
+    margin-right: 0px;
+    font-weight: 600;
+    color: black;
+    text-shadow: 1px 1px white;
+}
+
+.username{
+    margin-right: 80px;
+    font-weight: 600;
+    color: black;
+    text-shadow: 1px 1px white;
+}
+
+.user{
+    margin-top: -100px;
+    height: 40px;
+    border-radius: 10px;
+    margin-left: -170px;
+}
+
+.passname{
+    margin-right: 110px;
+    font-weight: 600;
+    color: black;
+    text-shadow: 1px 1px white;
+}
+
+.pass{
+    margin-top: -100px;
+    height: 40px;
+    border-radius: 10px;
+    margin-left: -140px;
+}
+.repassname{
+    margin-right: 65px;
+    font-weight: 600;
+    color: black;
+    text-shadow: 1px 1px white;
+
+
+}.repass{
+    margin-top: -100px;
+    height: 40px;
+    border-radius: 10px;
+    margin-left: -150px;
+}
+
+
+.Emailname{
+    margin-right: 80px;
+    font-weight: 600;
+    color: black;
+    text-shadow: 1px 1px white;
+margin-top: 100px;
+
+}
+
+.email{
+    margin-top: -100px;
+    height: 40px;
+    border-radius: 10px;
+    margin-left: -90px;
+
+}
+
+.sex{
+    
+    margin-top: -40px;
+    height: 40px;
+    border-radius: 10px;
+    width: 100px;
+}
+
+
+.sk{
+    
+    margin-top: -20px;
+    height: 40px;
+    border-radius: 10px;
+    width: 200px;
+    margin-left: 50px;
+}
+
+.sexname{
+    margin-bottom: -30px;
+    font-weight: 600;
+    color: black;
+    text-shadow: 1px 1px white;
+}
+.bd{
+    width: 180px;
+    margin-left: 10px;
+    margin-top: -40px;
+    height: 60px;
+    border-radius: 10px;
+}
+
+.miname{
+    margin-right: 150px;
+    font-weight: 600;
+    color: black;
+    text-shadow: 1px 1px white;
+
+}
+
+.zip{
+    position: absolute;
+    margin-top: 155px;
+    height: 40px;
+    border-radius: 10px;
+    width: 100px;
+    margin-left: 160px;
+}
+
+.zipbox{
+    width: 500px;
+    height: 200px;
+    margin-left: 1050px;
+
+}
+
+.zipname{
+    margin-left: 510px;
+    font-weight: 600;
+    color: black;
+    text-shadow: 1px 1px white;
+    
+
+}
+
+.addressname{
+    margin-right: 110px;
+    font-weight: 600;
+    color: black;
+    text-shadow: 1px 1px white;
+}
+
+.Purok{
+
+    margin-top: -100px;
+    position: absolute;
+    border-radius: 10px;
+    height: 40px;
+    margin-right: 720px;
+}
+
+.Barranggay{
+    position: absolute;
+    margin-top: -100px;
+    height: 40px;
+    border-radius: 10px;
+    margin-right: 290px;
+}
+.CM{
+    position: absolute;
+    margin-top: -100px;
+    height: 40px;
+    border-radius: 10px;
+    margin-right: -100px;
+}
+.Province{
+
+    position: absolute;
+    margin-top: -100px;
+    height: 40px;
+    border-radius: 10px;
+    margin-right: -520px;
+}
+
+.Country{
+    position: absolute;
+    margin-top: -100px;
+    height: 40px;
+    border-radius: 10px;
+    margin-left: 890px;
+    width: 140px;
+}
+
+.login{
+
+    width: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.loginpath{
+    padding-left: 45px;
+    padding-top: 5px;
+    height: 40px;
+    width: 100px;
+    background-color: rgba(205, 150, 79, 0.683);
+    font-size: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    color: white;
+    border-radius: 20px;
+    border: 2px solid white;
+
+}
+
+.home{
+
+    width: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.homepath{
+    padding-left: 45px;
+    padding-top: 5px;
+    height: 40px;
+    width: 100px;
+    background-color: rgba(205, 150, 79, 0.804);
+    font-size: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    color: white;
+    border-radius: 20px;
+    border: 2px solid white;
+
+}
+
+a:hover {
+    background-color: white;
+    transform: scale(1.05);
+    border-radius: 20px;
+    border: 2px solid brown;
+    color: brown;
+  }
+
+.footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid black;
+    margin-top: -10px;
+    height: 62px;
+    width: 1410px;
+    background-color: rgba(205, 150, 79, 0.683);
+
+}
+
+
+.header{
+    justify-content: end;
+    margin-top: 5px;
+    background-color: rgba(205, 150, 79, 0.683);
+    display: flex;
+    height: 70px;
+    width: 1365px;
+    border: 2px solid black;
+}
+.here{
+    height: 150px;
+    width: 190px;
+    position: absolute;
+    margin-left: 210px;
+    z-index: 1;
+
+}
+input:hover{
+
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+
+}
+
+
+
+.loginback{
+    position: absolute;
+    margin-top: -180px;
+    width: 100px;
+    margin-left: -70px;
+
+}
+
+.SignUp {
+    margin-right: -90px;
+    margin-top: 400px;
+    display: flex;
+    position: absolute;
+}
+
+
+
+
+
+#password-strength {
+    display: flex;
+    flex-direction: column;  /* Arrange child elements in a column */
+    font-size: 14px;
+    color: red;
+    margin-top: -45px;
+    margin-left: 360px;
+}
+
+
+
+.idl{
+
+    position: absolute;
+    margin-top: -330px;
+    z-index: 1;
+}
+
+.fl{
+
+    position: absolute;
+    margin-top: -330px;
+    z-index: 1;
+    margin-left: 230px;
+}
+
+
+.ll{
+    position: absolute;
+    margin-top: -330px;
+    z-index: 1;
+    margin-left: 460px;
+}
+
+.ml{
+    position: absolute;
+    margin-top: -330px;
+    z-index: 1;
+    margin-left: 680px;
+}
+
+
+.El{
+    position: absolute;
+    margin-top: -100px;
+    z-index: 1;
+    margin-left: 910px;
+}
+
+
+
+
+
+
+.eml{
+
+    position: absolute;
+    margin-top: -70px;
+    z-index: 1;
+}
+
+.ul{
+
+    position: absolute;
+    margin-top: -70px;
+    z-index: 1;
+    margin-left: 220px;
+}
+
+.pl{
+    position: absolute;
+    margin-top: -70px;
+    z-index: 1;
+    margin-left: 430px;
+}
+
+.rpl{
+    position: absolute;
+    margin-top: -70px;
+    z-index: 1;
+    margin-left: 650px;
+}
+
+
+.zl{
+    position: absolute;
+    margin-top: 160px;
+    z-index: 1;
+    margin-left: 1000px;
+}
+
+
+
+
+.Pul{
+
+    position: absolute;
+    margin-top: 180px;
+    z-index: 1;
+}
+
+.bl{
+
+    position: absolute;
+    margin-top: 180px;  
+    z-index: 1;
+    margin-left: 240px;
+}
+
+.cml{
+    position: absolute;
+    margin-top: 180px;
+    z-index: 1;
+    margin-left: 420px;
+}
+
+.Prol{
+    position: absolute;
+    margin-top: 180px;
+    z-index: 1;
+    margin-left: 640px;
+}
+
+.cl{
+    position: absolute;
+    margin-top: 180px;
+    z-index: 1;
+    margin-left: 820px;
+}
+
+
+.RegisterBB {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+    width: 390px;
+    background-color: rgb(175, 106, 74);
+    color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Softer shadow */
+    font-weight: 600;
+    font-size: 20px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease, opacity 0.2s ease;
+    margin-top: 20px;
+    margin-left: -200px;
+    position: absolute;
+}
+
+/* Hover Effects */
+.RegisterBB:hover {
+    background-color: rgb(135, 87, 52); /* Slightly darker shade for hover */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3); /* Deeper shadow for more prominence */
+    transform: translateY(-4px); /* Slight lift effect */
+    opacity: 0.9; /* Subtle fade effect */
+}
+
